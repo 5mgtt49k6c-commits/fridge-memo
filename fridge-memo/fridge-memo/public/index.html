@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>冷蔵庫メモ</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">FRIDGE MEMO</p>
+      <h1>冷蔵庫メモ</h1>
+      <p>食材の賞味期限を管理して、食品ロスを減らそう</p>
+      <p class="today">今日：<!-- TODAY --></p>
+    </header>
+    <section class="panel">
+      <h2>食材を登録</h2>
+      <!-- ERROR -->
+      <form action="/add" method="post" class="add-form">
+        <label>食材名
+          <input name="name" type="text" placeholder="例：卵" required maxlength="50">
+        </label>
+        <label>賞味期限
+          <input name="date" type="date" required>
+        </label>
+        <button class="add" type="submit">登録する</button>
+      </form>
+    </section>
+    <section class="panel">
+      <div class="list-title"><h2>登録した食材</h2><span><!-- COUNT --> 件</span></div>
+      <p class="help">賞味期限が近い順に表示しています</p>
+      <div class="legend"><span>🟢 4日以上</span><span>🟡 1〜3日</span><span>🔴 当日・期限超過</span></div>
+      <div class="foods"><!-- FOODS --></div>
+    </section>
+    <footer>賞味期限は目安です。保存状態や食品の表示も確認してください</footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "name": "fridge-memo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "冷蔵庫の食材と賞味期限を管理するWebアプリ",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}

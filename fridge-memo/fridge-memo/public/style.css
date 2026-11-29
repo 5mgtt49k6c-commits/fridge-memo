@@ -1,0 +1,44 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #f1f5f2;
+  color: #233c33;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+}
+main { max-width: 740px; margin: 0 auto; padding: 28px 18px; }
+header { background: #27624d; color: white; border-radius: 16px; padding: 24px; margin-bottom: 20px; }
+.eyebrow { font-size: 12px; letter-spacing: 2px; opacity: .85; }
+h1 { margin: 3px 0; font-size: 32px; }
+header p { margin: 5px 0; }
+.today { font-size: 13px; margin-top: 14px; opacity: .9; }
+.panel { background: white; border: 1px solid #dce6df; border-radius: 14px; padding: 22px; margin-bottom: 16px; }
+h2 { font-size: 20px; margin: 0 0 12px; }
+.add-form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+label { display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; min-width: 0; }
+input { width: 100%; min-width: 0; padding: 11px; border: 1px solid #bccdc3; border-radius: 8px; font: inherit; background: white; color: inherit; }
+button { font: inherit; cursor: pointer; border-radius: 8px; border: none; }
+.add { grid-column: 1 / -1; background: #27624d; color: white; font-weight: 600; padding: 12px; }
+.add:hover { background: #194b39; }
+.list-title { display: flex; justify-content: space-between; align-items: baseline; }
+.list-title span, .help, footer { color: #52685e; font-size: 13px; }
+.help { margin: 0 0 10px; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; margin-bottom: 16px; }
+.food { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px; margin-bottom: 10px; border-radius: 9px; border-left: 5px solid #388451; background: #eef7ee; }
+.food h3 { margin: 0; font-size: 17px; overflow-wrap: anywhere; }
+.food p { font-size: 13px; margin: 3px 0 0; }
+.food.soon { background: #fff7df; border-color: #cf970b; }
+.food.expired { background: #ffeded; border-color: #ca4545; }
+.food-actions { display: flex; gap: 9px; align-items: center; flex-shrink: 0; }
+.status { font-size: 13px; font-weight: bold; }
+.delete { background: white; color: #7a3535; border: 1px solid #d6b4b4; padding: 6px 10px; font-size: 13px; }
+.delete:hover { background: #fce4e4; }
+.empty { text-align: center; color: #52685e; background: #f5f8f6; padding: 24px 8px; border-radius: 8px; }
+.error { color: #9b2929; font-size: 14px; }
+footer { text-align: center; }
+@media (max-width: 480px) {
+  .add-form { grid-template-columns: 1fr; }
+  .panel { padding: 16px; }
+  .food { align-items: flex-start; flex-direction: column; }
+  .food-actions { width: 100%; justify-content: space-between; }
+}
